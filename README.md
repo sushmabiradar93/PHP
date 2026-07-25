@@ -1,8 +1,8 @@
-# WPoets Full Stack Developer Assignment
+Full Stack Developer Assignment
 
 ## Overview
 
-This project is a Full Stack PHP application developed as part of the WPoets Full Stack Developer assessment.
+This project is a Full Stack PHP application developed as part of the Full Stack Developer assessment.
 
 The application provides:
 
@@ -119,7 +119,7 @@ slider-project/
 ### Create Database
 
 ```sql
-CREATE DATABASE wpoets_assignment;
+CREATE DATABASE php_assignment;
 ```
 
 ### Import Schema
@@ -168,8 +168,8 @@ Example:
 
 ```php
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'wpoets_assignment');
-define('DB_USERMAME', 'root');
+define('DB_NAME', '###');
+define('DB_USERMAME', '###');
 define('DB_PASSWORD', '');
 ```
 
